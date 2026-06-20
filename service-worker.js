@@ -1,4 +1,4 @@
-const CACHE_NAME = 'champions-unbound-champion-profile-v1';
+const CACHE_NAME = 'champions-unbound-rebuild-clean-20260620-1';
 const APP_SHELL = [
   "./",
   "./index.html",
